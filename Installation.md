@@ -1,4 +1,3 @@
-# Installation
 Follow these steps:
 1. install the _Black & White Scripting Tools_
 2. install the _BWCI Fan Patch_
