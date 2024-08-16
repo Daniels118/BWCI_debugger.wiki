@@ -54,19 +54,70 @@ Each command must be entered on a separate line; to end the list, enter `end`.
 
 ### `compile`
 
+`compile code [-raw] -- [expression]`  
+Compile and execute `expression`. If expression is not provided on the same line, you will be prompted for multiple lines of code; to terminate the code block enter `end`.
+
+`compile file [-raw] filename`  
+Compile and execute the code from the provided file.
+
+The code will be wrapped in a temporary script named `_gdb_expr_`. If you need to declare local variables, you must set the `-raw` flag and provide the full script definition.
+
 ### `condition`, `cond`
+
+`condition n expression`  
+Set a condition on breakpoint `n`.
+
+`condition n`  
+Remove the condition from breakpoint `n`.
 
 ### `continue`, `c`
 
+Resume script execution.
+
 ### `define`
+
+`define cmdname`  
+Create a user defined command. You will be prompted for multiple lines of code; to terminate the code block enter `end`.
 
 ### `delete`, `d`
 
+`delete`  
+Delete all breakpoints. You will be asked for confirmation.
+
+`delete n`  
+Delete breakpoint `n`.
+
+`delete display n`  
+Delete the global display `n`.
+
 ### `directory`
+
+`directory dir1 ... dirN`  
+Add directory names to front of source path.
+
+`directory`  
+Clear source path.
 
 ### `disassemble`, `disas`
 
+`disassemble [/m|/s]`  
+Show ASM code around the current instruction.
+
+`disassemble [/m|/s] [from,to]`  
+Show ASM code between `from` and `to`. An instruction address can be absolute or relative to the current address; to use relative address simply prepend a `+` or a `-` to the offset.
+
+The options `/m` and `/s` can be used to display original source lines, if available.
+
 ### `disable`
+
+`disable`  
+Disable all breakpoints.
+
+`disable n`  
+Disable breakpoint `n`.
+
+`disable display n`  
+Disable the global display `n`.
 
 ### `display`
 
