@@ -40,8 +40,20 @@ Here an explanation of the flags:
 `/consolepos bl` sets the console window position in the bottom left corner of the screen  
 `/windowpos br` sets the game window position to bottom right corner of the screen  
 `/gdb` select gdb as debug interface  
-`/gdb:script init.gdb` searches
- for a file named init.gdb in the source folder and executes it at startup  
+`/gdb:script init.gdb` searches for a file named _init.gdb_ in the source folder and executes it at startup  
 `/debug:src ...` sets the CHL source folder
 
 You are now ready to debug your scripts, just double click `gdb.cmd` and wait for the debugger to start. Please note that gdb will immediately pause the game, you have to type `c` at the console prompt in order to continue.
+
+## Command line options
+`/console` opens a console window  
+`/consolepos bl|br|tl|tr` sets the console window position  
+`/windowpos bl|br|tl|tr` sets the game window position  
+`/debug:src ...` sets the CHL source folder  
+`/debug:inc ...` sets the C header files folder
+
+`/gdb` select gdb as debug interface  
+`/gdb:script ...` set a startup script for gdb
+
+`/xdebug` select XDebug as debug interface  
+`/xdebug:port ...` sets the XDebug listen port (default is 9003)  
