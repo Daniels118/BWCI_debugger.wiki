@@ -1,121 +1,121 @@
 Most commands have been designed with the same syntax of original gdb commands, so if you are familiar with gdb it will be extremely easy for you to start.
 
-### `advance`
+#### `advance`
 
-### `backtrace`, `bt`, `where`
+#### `backtrace`, `bt`, `where`
 
-### `break`, `b`
+#### `break`, `b`
 
-### `call`
+#### `call`
 
-### `catch`
+#### `catch`
 
-### `clear`
+#### `clear`
 
-### `commands`
+#### `commands`
 
-### `compile`
+#### `compile`
 
-### `condition`, `cond`
+#### `condition`, `cond`
 
-### `continue`, `c`
+#### `continue`, `c`
 
-### `define`
+#### `define`
 
-### `delete`, `d`
+#### `delete`, `d`
 
-### `directory`
+#### `directory`
 
-### `disassemble`, `disas`
+#### `disassemble`, `disas`
 
-### `disable`
+#### `disable`
 
-### `display`
+#### `display`
 
-### `down`
+#### `down`
 
-### `down-silently`
+#### `down-silently`
 
-### `echo`
+#### `echo`
 
-### `enable`
+#### `enable`
 
-### `end` (script only)
+#### `end` (script only)
 
-### `eval`
+#### `eval`
 
-### `fg`
+#### `fg`
 
-### `finish`
+#### `finish`
 
-### `frame`, `f`
+#### `frame`, `f`
 
-### `help`
+#### `help`
 
-### `if` (script only)
+#### `if` (script only)
 
-### `ignore`
+#### `ignore`
 
-### `info`
+#### `info`
 
-### `jump`, `j`
+#### `jump`, `j`
 
-### `kill`
+#### `kill`
 
-### `list`
+#### `list`
 
-### `loop_break` (script only)
+#### `loop_break` (script only)
 
-### `loop_continue` (script only)
+#### `loop_continue` (script only)
 
-### `make`
+#### `make`
 
-### `next`, `n`
+#### `next`, `n`
 
-### `nexti`, `ni`
+#### `nexti`, `ni`
 
-### `output`
+#### `output`
 
-### `print`, `p`
+#### `print`, `p`
 
-### `printf`
+#### `printf`
 
-### `quit`, `q`
+#### `quit`, `q`
 
-### `return`, `ret`
+#### `return`, `ret`
 
-### `run`, `r`
+#### `run`, `r`
 
-### `select-frame`
+#### `select-frame`
 
-### `set`
+#### `set`
 
-### `shell`, `!`
+#### `shell`, `!`
 
-### `show`
+#### `show`
 
-### `source`
+#### `source`
 
-### `step`, `s`
+#### `step`, `s`
 
-### `stepi`, `si`
+#### `stepi`, `si`
 
-### `tbreak`
+#### `tbreak`
 
-### `thread`
+#### `thread`
 
-### `undisplay`
+#### `undisplay`
 
-### `until`, `u`
+#### `until`, `u`
 
-### `up`
+#### `up`
 
-### `updatechl` (custom)
+#### `updatechl` (custom)
 
-### `watch`
+#### `watch`
 
-### `whatis`
+#### `whatis`
 
-### `while` (script only)
+#### `while` (script only)
 
-### `x`
+#### `x`
