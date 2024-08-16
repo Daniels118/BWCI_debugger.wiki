@@ -1,121 +1,142 @@
 Most commands have been designed with the same syntax of original gdb commands, so if you are familiar with gdb it will be extremely easy for you to start.
 
-#### `advance`
+### `advance`
 
-#### `backtrace`, `bt`, `where`
+`advance *ip`  
+Continue the execution of the active thread until it reaches the given instruction address.
 
-#### `break`, `b`
+`advance line`  
+Continue the execution of the active thread until it reaches the given source line number.
 
-#### `call`
+### `backtrace`, `bt`, `where`
 
-#### `catch`
+`backtrace`  
+Print all frames in the active thread.
 
-#### `clear`
+`backtrace n`  
+Print all frames between current and current+n.
 
-#### `commands`
+### `break`, `b`
 
-#### `compile`
+`break`  
+Set breakpoint at next instruction.
 
-#### `condition`, `cond`
+`break [file:]line [thread threadId] [if expr]`  
+Set breakpoint at line number.
 
-#### `continue`, `c`
+### `call`
 
-#### `define`
+`call script_name [arg0,...,argN]`  
+Call a CHL script with optional parameters.
 
-#### `delete`, `d`
+### `catch`
 
-#### `directory`
+### `clear`
 
-#### `disassemble`, `disas`
+### `commands`
 
-#### `disable`
+### `compile`
 
-#### `display`
+### `condition`, `cond`
 
-#### `down`
+### `continue`, `c`
 
-#### `down-silently`
+### `define`
 
-#### `echo`
+### `delete`, `d`
 
-#### `enable`
+### `directory`
 
-#### `end` (script only)
+### `disassemble`, `disas`
 
-#### `eval`
+### `disable`
 
-#### `fg`
+### `display`
 
-#### `finish`
+### `down`
 
-#### `frame`, `f`
+### `down-silently`
 
-#### `help`
+### `echo`
 
-#### `if` (script only)
+### `enable`
 
-#### `ignore`
+### `end` (script only)
 
-#### `info`
+### `eval`
 
-#### `jump`, `j`
+### `fg`
 
-#### `kill`
+### `finish`
 
-#### `list`
+### `frame`, `f`
 
-#### `loop_break` (script only)
+### `help`
 
-#### `loop_continue` (script only)
+### `if` (script only)
 
-#### `make`
+### `ignore`
 
-#### `next`, `n`
+### `info`
 
-#### `nexti`, `ni`
+### `jump`, `j`
 
-#### `output`
+### `kill`
 
-#### `print`, `p`
+### `list`
 
-#### `printf`
+### `loop_break` (script only)
 
-#### `quit`, `q`
+### `loop_continue` (script only)
 
-#### `return`, `ret`
+### `make`
 
-#### `run`, `r`
+### `next`, `n`
 
-#### `select-frame`
+### `nexti`, `ni`
 
-#### `set`
+### `output`
 
-#### `shell`, `!`
+### `print`, `p`
 
-#### `show`
+### `printf`
 
-#### `source`
+### `quit`, `q`
 
-#### `step`, `s`
+### `return`, `ret`
 
-#### `stepi`, `si`
+### `run`, `r`
 
-#### `tbreak`
+### `select-frame`
 
-#### `thread`
+### `set`
 
-#### `undisplay`
+### `shell`, `!`
 
-#### `until`, `u`
+### `show`
 
-#### `up`
+### `source`
 
-#### `updatechl` (custom)
+### `step`, `s`
 
-#### `watch`
+### `stepi`, `si`
 
-#### `whatis`
+### `tbreak`
 
-#### `while` (script only)
+### `thread`
 
-#### `x`
+### `undisplay`
+
+### `until`, `u`
+
+### `up`
+
+### `updatechl` (custom)
+
+### `watch`
+
+### `whatis`
+
+### `while` (script only)
+
+### `x`
