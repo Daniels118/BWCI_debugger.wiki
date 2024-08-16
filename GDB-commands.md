@@ -2,11 +2,8 @@ Most commands have been designed with the same syntax of original gdb commands, 
 
 ### `advance`
 
-`advance *ip`  
-Continue the execution of the active thread until it reaches the given instruction address.
-
-`advance line`  
-Continue the execution of the active thread until it reaches the given source line number.
+`advance *ip|linenumber`  
+Continue the execution of the active thread until it reaches the given instruction address or line number.
 
 ### `backtrace`, `bt`, `where`
 
@@ -31,9 +28,29 @@ Call a CHL script with optional parameters.
 
 ### `catch`
 
+`catch syscall native_name`  
+Pause the execution whenever the given native function name is called. To find out the native function name for a given CHL statement, please refer to [this page](https://github.com/Daniels118/blackandwhite_ci/blob/main/chlasm_ci/dev_doc/instruction_examples.txt).
+
+`catch call script_name`  
+Pause the execution whenever the given script name is called synchronous.
+
+`catch run script_name`  
+Pause the execution whenever the given script name is started in background.
+
 ### `clear`
 
+`clear`  
+Delete breakpoints at next instruction.
+
+`clear *ip|[file:]linenumber`  
+Delete breakpoints at given instruction address or line number.
+
 ### `commands`
+
+`commands [breakpoint]`  
+Define a list of commands to be executed when the specified breakpoint is hit.
+If you omit the breakpoint ID, the command list will be attached to the last breakpoint set.
+Each command must be entered on a separate line; to end the list, enter `end`.
 
 ### `compile`
 
